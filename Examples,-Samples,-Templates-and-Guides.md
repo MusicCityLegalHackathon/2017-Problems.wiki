@@ -14,11 +14,24 @@
 
 ## "How Might We"
 
-* Origins of How Might We? | Humantific
-http://www.humantific.com/origins-of-how-might-we/
-
-* OpenIDEO - Try this Brainstorming Exercise for the Renewable Energy Challenge
+### OpenIDEO - Try this Brainstorming Exercise for the Renewable Energy Challenge
 https://challenges.openideo.com/blog/try-this-brainstorming-exercise-for-the-renewable-energy-challenge
+
+The following questions were identified as Opportunity Areas from our Research phase around the larger question,
+
+* **“How might communities lead the rapid transition to renewable energy?”**
+
+* **How might we** better communicate energy information – such as home and office energy usage, and energy choices – in a way that leads to increased development and use of renewable energy resources?
+
+* **How might we**  deploy existing, cost-competitive, technologies so that more communities can adopt renewable sources of energy?
+
+* **How might we**  re-think the way communities pay for, produce, and consume energy? What new and creative financing mechanisms or business models will incentivize uptake in renewable energy?
+
+* **How might we**  create and incentivize collaborations among different key players (such as businesses, utilities, or houses of worship) within a particular community, leading to innovative solutions?
+
+* **How might we**  take existing successful approaches and concepts and replicate and adapt them in new communities in order to increase access to or use of renewable energy?
+
+### More "How Might We" Resources
 
 * How_might_we.pdf
 http://crowdresearch.stanford.edu/w/img_auth.php/f/ff/How_might_we.pdf
@@ -35,5 +48,8 @@ http://www.designkit.org/methods
 * How might we … - O'Reilly Radar
 http://radar.oreilly.com/2014/02/how-might-we.html
 
-* Exercises to Build Your Questioning Muscles - Question Week : Question Week
-http://questionweek.com/exercises-to-build-your-questioning-muscles/
+* Exercises to Build Your Questioning Muscles - Question Week: Question Week
+http://questionweek.com/exercises-to-build-your-questioning-muscles
+
+* Origins of How Might We? | Humantific
+http://www.humantific.com/origins-of-how-might-we/
