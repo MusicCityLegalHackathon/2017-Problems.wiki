@@ -33,7 +33,7 @@ The following questions were identified as Opportunity Areas from our Research p
 
 ### More "How Might We" Resources
 
-* How_might_we.pdf
+* WHY create how might we questions & HOW to generate how might we questions 
 http://crowdresearch.stanford.edu/w/img_auth.php/f/ff/How_might_we.pdf
 
 * The Secret Phrase Top Innovators Use
